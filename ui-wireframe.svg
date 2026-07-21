@@ -1,0 +1,187 @@
+<svg viewBox="0 0 1360 940" xmlns="http://www.w3.org/2000/svg" font-family="'Hiragino Sans', 'Yu Gothic', sans-serif">
+  <rect x="0" y="0" width="1360" height="940" fill="#EEF0F5"/>
+
+  <!-- ============ Panel titles ============ -->
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1F2A44">① ログイン画面（/login）</text>
+  <text x="700" y="28" font-size="16" font-weight="700" fill="#1F2A44">② ダッシュボード（/）</text>
+  <text x="24" y="486" font-size="16" font-weight="700" fill="#1F2A44">③ 購入履歴（/purchases）</text>
+  <text x="700" y="486" font-size="16" font-weight="700" fill="#1F2A44">④ 設定（/settings）</text>
+
+  <!-- ============ ① Login screen ============ -->
+  <g transform="translate(24,44)">
+    <rect x="0" y="0" width="640" height="410" rx="10" fill="#F5F6FA" stroke="#D8DCE6"/>
+    <rect x="200" y="90" width="240" height="230" rx="12" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <circle cx="300" cy="128" r="9" fill="#4F8DFD"/>
+    <text x="316" y="133" font-size="13" font-weight="700" fill="#1F2A44">PayMiru（ペイミル）</text>
+
+    <text x="220" y="168" font-size="10" fill="#8A93A6">メールアドレス</text>
+    <rect x="220" y="174" width="200" height="22" rx="5" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="228" y="189" font-size="10" fill="#4A5468">demo@paymiru.app</text>
+
+    <text x="220" y="214" font-size="10" fill="#8A93A6">パスワード</text>
+    <rect x="220" y="220" width="200" height="22" rx="5" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="228" y="235" font-size="10" fill="#4A5468">••••••••••</text>
+
+    <rect x="220" y="254" width="200" height="26" rx="6" fill="#4F8DFD"/>
+    <text x="320" y="271" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">ログイン</text>
+
+    <text x="320" y="300" font-size="9" fill="#8A93A6" text-anchor="middle">デモ用アカウントが入力済みです。</text>
+    <text x="320" y="312" font-size="9" fill="#8A93A6" text-anchor="middle">そのまま「ログイン」を押してください。</text>
+  </g>
+
+  <!-- ============ ② Dashboard ============ -->
+  <g transform="translate(700,44)">
+    <rect x="0" y="0" width="636" height="410" rx="10" fill="#F5F6FA" stroke="#D8DCE6"/>
+
+    <!-- header w/ nav -->
+    <rect x="0" y="0" width="636" height="40" fill="#1F2A44"/>
+    <circle cx="22" cy="20" r="8" fill="#4F8DFD"/>
+    <text x="36" y="24" font-size="11" font-weight="700" fill="#FFFFFF">PayMiru</text>
+    <rect x="110" y="10" width="72" height="18" rx="9" fill="#2E3A57"/>
+    <text x="146" y="22" font-size="8" fill="#B6E4CE" text-anchor="middle">● モックデータ</text>
+    <text x="230" y="23" font-size="9" fill="#FFFFFF" font-weight="700">ダッシュボード</text>
+    <text x="330" y="23" font-size="9" fill="#B7BFD0">購入履歴</text>
+    <text x="400" y="23" font-size="9" fill="#B7BFD0">設定</text>
+    <text x="540" y="23" font-size="9" fill="#C7CEDE">田中さくら さん</text>
+    <rect x="592" y="12" width="34" height="16" rx="4" fill="none" stroke="#5A6580"/>
+    <text x="609" y="23" font-size="7" fill="#DDE1EA" text-anchor="middle">ログアウト</text>
+
+    <!-- summary cards -->
+    <rect x="16" y="54" width="192" height="76" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="28" y="72" font-size="9" fill="#8A93A6">今月の支出合計</text>
+    <text x="28" y="98" font-size="18" font-weight="700" fill="#1F2A44">¥8,420</text>
+    <text x="28" y="116" font-size="8" fill="#E0574E">先月比 +12%</text>
+
+    <rect x="222" y="54" width="192" height="76" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="234" y="72" font-size="9" fill="#8A93A6">連携中のサブスク</text>
+    <text x="234" y="98" font-size="18" font-weight="700" fill="#1F2A44">5件</text>
+    <text x="234" y="116" font-size="8" fill="#8A93A6">次回更新：3日後</text>
+
+    <rect x="428" y="54" width="192" height="76" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="440" y="70" font-size="9" fill="#8A93A6">今月の予算消化率</text>
+    <text x="588" y="70" font-size="8" fill="#4F8DFD" text-anchor="end">編集</text>
+    <text x="440" y="94" font-size="16" font-weight="700" fill="#1F2A44">67%</text>
+    <rect x="440" y="100" width="168" height="6" rx="3" fill="#E9ECF3"/>
+    <rect x="440" y="100" width="112" height="6" rx="3" fill="#4F8DFD"/>
+    <text x="440" y="120" font-size="8" fill="#8A93A6">上限 ¥12,000／残り ¥3,580</text>
+
+    <!-- charts -->
+    <rect x="16" y="140" width="192" height="150" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="28" y="158" font-size="9" font-weight="700" fill="#1F2A44">カテゴリ別支出</text>
+    <circle cx="112" cy="220" r="46" fill="#E9ECF3"/>
+    <path d="M112,220 L112,174 A46,46 0 0,1 152,242 Z" fill="#4F8DFD"/>
+    <path d="M112,220 L152,242 A46,46 0 0,1 80,248 Z" fill="#7BB4FF"/>
+    <circle cx="112" cy="220" r="23" fill="#FFFFFF"/>
+
+    <rect x="222" y="140" width="398" height="150" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="234" y="158" font-size="9" font-weight="700" fill="#1F2A44">月別支出の推移</text>
+    <line x1="234" y1="264" x2="606" y2="264" stroke="#E3E6EE"/>
+    <polyline points="234,246 280,228 326,252 372,214 418,232 464,196 510,208 556,180 602,190" fill="none" stroke="#4F8DFD" stroke-width="2"/>
+
+    <!-- lists -->
+    <rect x="16" y="300" width="298" height="96" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="28" y="318" font-size="9" font-weight="700" fill="#1F2A44">サブスク更新リマインド</text>
+    <text x="28" y="338" font-size="8" fill="#4A5468">・マンガ読み放題プラン　残り3日　¥980</text>
+    <text x="28" y="354" font-size="8" fill="#4A5468">・音声配信プレミアム　残り9日　¥600</text>
+
+    <rect x="322" y="300" width="298" height="96" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="334" y="318" font-size="9" font-weight="700" fill="#1F2A44">最近の購入履歴</text>
+    <text x="596" y="318" font-size="7" fill="#4F8DFD" text-anchor="end">すべて見る</text>
+    <text x="334" y="338" font-size="8" fill="#4A5468">・ゲームA スタミナ回復　¥480　7/18 ›</text>
+    <text x="334" y="354" font-size="8" fill="#4A5468">・電子書籍アプリB 単行本1冊　¥660 ›</text>
+  </g>
+
+  <!-- ============ ③ Purchases list w/ filters ============ -->
+  <g transform="translate(24,502)">
+    <rect x="0" y="0" width="640" height="410" rx="10" fill="#F5F6FA" stroke="#D8DCE6"/>
+    <rect x="0" y="0" width="640" height="40" fill="#1F2A44"/>
+    <circle cx="22" cy="20" r="8" fill="#4F8DFD"/>
+    <text x="36" y="24" font-size="11" font-weight="700" fill="#FFFFFF">PayMiru</text>
+    <text x="230" y="23" font-size="9" fill="#B7BFD0">ダッシュボード</text>
+    <text x="330" y="23" font-size="9" fill="#FFFFFF" font-weight="700">購入履歴</text>
+    <text x="400" y="23" font-size="9" fill="#B7BFD0">設定</text>
+
+    <text x="20" y="70" font-size="13" font-weight="700" fill="#1F2A44">購入履歴</text>
+
+    <!-- filter bar -->
+    <rect x="16" y="84" width="608" height="66" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="30" y="104" font-size="8" fill="#8A93A6">カテゴリ</text>
+    <rect x="30" y="110" width="90" height="20" rx="4" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="146" y="104" font-size="8" fill="#8A93A6">開始日</text>
+    <rect x="146" y="110" width="90" height="20" rx="4" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="262" y="104" font-size="8" fill="#8A93A6">終了日</text>
+    <rect x="262" y="110" width="90" height="20" rx="4" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="378" y="104" font-size="8" fill="#8A93A6">検索（アプリ名・商品名）</text>
+    <rect x="378" y="110" width="140" height="20" rx="4" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <rect x="530" y="110" width="88" height="20" rx="4" fill="none" stroke="#C9CFDC"/>
+    <text x="574" y="123" font-size="7" fill="#4A5468" text-anchor="middle">条件をリセット</text>
+
+    <rect x="16" y="160" width="608" height="26" rx="6" fill="#E9F0FF"/>
+    <text x="28" y="177" font-size="8" fill="#3D5C99">42件 / 合計 ¥58,200</text>
+    <rect x="530" y="163" width="86" height="20" rx="4" fill="#4F8DFD"/>
+    <text x="573" y="176" font-size="7" fill="#FFFFFF" text-anchor="middle" font-weight="700">CSVエクスポート</text>
+
+    <!-- table rows -->
+    <rect x="16" y="196" width="608" height="196" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <g font-size="8" fill="#4A5468">
+      <text x="30" y="218">ゲームA スタミナ回復　ゲーム課金</text>
+      <text x="596" y="218" text-anchor="end">¥480　7/18 ›</text>
+      <line x1="28" y1="228" x2="612" y2="228" stroke="#F0F1F5"/>
+      <text x="30" y="246">電子書籍アプリB 単行本1冊　電子書籍</text>
+      <text x="596" y="246" text-anchor="end">¥660　7/16 ›</text>
+      <line x1="28" y1="256" x2="612" y2="256" stroke="#F0F1F5"/>
+      <text x="30" y="274">音声配信プレミアム 月額プラン　音楽・動画配信</text>
+      <text x="596" y="274" text-anchor="end">¥600　7/15 ›</text>
+      <line x1="28" y1="284" x2="612" y2="284" stroke="#F0F1F5"/>
+      <text x="30" y="302">学習アプリD 月額プラン　学習・自己投資</text>
+      <text x="596" y="302" text-anchor="end">¥1,200　7/12 ›</text>
+      <line x1="28" y1="312" x2="612" y2="312" stroke="#F0F1F5"/>
+      <text x="30" y="330">マンガ読み放題プラン　サブスクリプション</text>
+      <text x="596" y="330" text-anchor="end">¥980　7/9 ›</text>
+    </g>
+  </g>
+
+  <!-- ============ ④ Settings ============ -->
+  <g transform="translate(700,502)">
+    <rect x="0" y="0" width="636" height="410" rx="10" fill="#F5F6FA" stroke="#D8DCE6"/>
+    <rect x="0" y="0" width="636" height="40" fill="#1F2A44"/>
+    <circle cx="22" cy="20" r="8" fill="#4F8DFD"/>
+    <text x="36" y="24" font-size="11" font-weight="700" fill="#FFFFFF">PayMiru</text>
+    <text x="230" y="23" font-size="9" fill="#B7BFD0">ダッシュボード</text>
+    <text x="330" y="23" font-size="9" fill="#B7BFD0">購入履歴</text>
+    <text x="400" y="23" font-size="9" fill="#FFFFFF" font-weight="700">設定</text>
+
+    <text x="20" y="70" font-size="13" font-weight="700" fill="#1F2A44">設定</text>
+
+    <!-- profile card -->
+    <rect x="16" y="84" width="604" height="100" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="30" y="104" font-size="10" font-weight="700" fill="#1F2A44">プロフィール</text>
+    <text x="30" y="124" font-size="8" fill="#8A93A6">名前</text>
+    <rect x="30" y="130" width="260" height="20" rx="4" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="40" y="144" font-size="8" fill="#4A5468">田中さくら</text>
+    <text x="310" y="124" font-size="8" fill="#8A93A6">メールアドレス</text>
+    <rect x="310" y="130" width="260" height="20" rx="4" fill="#FFFFFF" stroke="#C9CFDC"/>
+    <text x="320" y="144" font-size="8" fill="#4A5468">demo@paymiru.app</text>
+    <rect x="30" y="158" width="60" height="18" rx="4" fill="#4F8DFD"/>
+    <text x="60" y="170" font-size="7" fill="#FFFFFF" text-anchor="middle" font-weight="700">保存</text>
+
+    <!-- budget card -->
+    <rect x="16" y="196" width="604" height="80" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="30" y="216" font-size="10" font-weight="700" fill="#1F2A44">予算設定</text>
+    <text x="30" y="240" font-size="8" fill="#8A93A6">今月の予算消化率</text>
+    <text x="590" y="238" font-size="8" fill="#4F8DFD" text-anchor="end">編集</text>
+    <rect x="30" y="248" width="560" height="6" rx="3" fill="#E9ECF3"/>
+    <rect x="30" y="248" width="0" height="6" rx="3" fill="#4F8DFD"/>
+    <text x="30" y="268" font-size="8" fill="#8A93A6">上限 ¥12,000／残り ¥12,000</text>
+
+    <!-- notifications card -->
+    <rect x="16" y="288" width="604" height="104" rx="8" fill="#FFFFFF" stroke="#E3E6EE"/>
+    <text x="30" y="308" font-size="10" font-weight="700" fill="#1F2A44">通知設定</text>
+    <text x="30" y="332" font-size="8" fill="#4A5468">サブスク更新リマインド</text>
+    <rect x="580" y="322" width="24" height="14" rx="7" fill="#4F8DFD"/>
+    <circle cx="598" cy="329" r="6" fill="#FFFFFF"/>
+    <text x="30" y="364" font-size="8" fill="#4A5468">予算超過アラート</text>
+    <rect x="580" y="354" width="24" height="14" rx="7" fill="#4F8DFD"/>
+    <circle cx="598" cy="361" r="6" fill="#FFFFFF"/>
+  </g>
+</svg>
